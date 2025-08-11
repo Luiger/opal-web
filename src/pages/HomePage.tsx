@@ -77,35 +77,35 @@ const HomePage = () => {
     },
     {
       id: 3,
-      title: "Flujos de Trabajo de Ejemplo",
-      icon: <Zap size={48} className="icon" />,
-      content: (
-        <>
-          <h2 className="subtitle">Flujos de Trabajo de Ejemplo</h2>
-          <p className="description">
-            Crea aplicaciones específicas describiendo lo que necesitas en lenguaje natural.
+  title: "Flujos de Trabajo de Ejemplo",
+  icon: <Zap size={48} className="icon" />,
+  content: (
+    <>
+      <h2 className="subtitle">Flujos de Trabajo de Ejemplo</h2>
+      <p className="description">
+        Crea aplicaciones específicas describiendo lo que necesitas en lenguaje natural.
+      </p>
+      <div className="card-grid-horizontal"> {/* Cambiado a card-grid-horizontal */}
+        <div className="card">
+          <h3 className="card-title">Generador de Imágenes para Blog</h3>
+          <p className="card-text">
+            Instrucción: "Crea una app que genere una imagen con una pancarta de texto para una publicación de blog."
           </p>
-          <div className="card-grid">
-            <div className="card">
-              <h3 className="card-title">Generador de Imágenes para Blog</h3>
-              <p className="card-text">
-                Instrucción: "Crea una app que genere una imagen con una pancarta de texto para una publicación de blog."
-              </p>
-            </div>
-            <div className="card">
-              <h3 className="card-title">Guion para Video Corto</h3>
-              <p className="card-text">
-                Instrucción: "Investiga una tendencia actual de IA y genera un guion para un video corto."
-              </p>
-            </div>
-            <div className="card">
-              <h3 className="card-title">Asistente de Marketing</h3>
-              <p className="card-text">
-                Instrucción: "Crea una app que investigue un producto y genere texto de marketing y descripciones de video."
-              </p>
-            </div>
-          </div>
-        </>
+        </div>
+        <div className="card">
+          <h3 className="card-title">Guion para Video Corto</h3>
+          <p className="card-text">
+            Instrucción: "Investiga una tendencia actual de IA y genera un guion para un video corto."
+          </p>
+        </div>
+        <div className="card">
+          <h3 className="card-title">Asistente de Marketing</h3>
+          <p className="card-text">
+            Instrucción: "Crea una app que investigue un producto y genere texto de marketing y descripciones de video."
+          </p>
+        </div>
+      </div>
+    </>
       ),
     },
     {
